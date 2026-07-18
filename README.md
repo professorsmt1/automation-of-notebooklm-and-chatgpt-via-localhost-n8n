@@ -1,0 +1,1 @@
+# automation-of-notebooklm-and-chatgpt-via-localhost-n8n
